@@ -1,16 +1,57 @@
-# React + Vite
+# Reelax Assignment
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a React JS implementation of the Reelax Assignment UI created based on the provided Figma design.
 
-Currently, two official plugins are available:
+The application focuses on building a clean, responsive, and visually accurate user interface while maintaining structured and reusable React code.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Responsive React JS UI
+- Pixel-perfect layout inspired by the Figma design
+- Billing Information Form
+- Order Summary Section
+- Coupon Section
+- Wallet Balance Card
+- Payment Button Section
+- Clean and organized code structure
+- Modern UI styling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React JS
+- Vite
+- JavaScript
+- HTML
+- CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+Clone the repository and install dependencies:
+
+```bash
+npm install
+
+Run the development server:
+
+npm run dev
+Folder Structure
+src/
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css 
+Project Overview
+
+The project recreates the Reelax payment and billing interface using React JS with a responsive layout and modern styling approach.
+
+The UI includes:
+
+Navigation Bar
+Billing Details Form
+Pricing Summary
+Coupon Application Section
+Wallet Balance Section
+Payment Summary
+
+
+Author
+Bhavana Seelam
